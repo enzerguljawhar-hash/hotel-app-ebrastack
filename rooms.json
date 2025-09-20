@@ -1,0 +1,40 @@
+[
+  {
+    "id": 1,
+    "name": "Deluxe Room",
+    "price": 120,
+    "description": "Spacious deluxe room with a king-size bed, balcony view, and complimentary breakfast.",
+    "images": [
+      "images/deluxe1.jpg",
+      "images/deluxe2.jpg",
+      "images/deluxe3.jpg"
+    ],
+    "reviews": [
+      {"user": "John D.","rating": 5,"comment": "Amazing stay! Very comfortable and clean."}
+    ]
+  },
+  {
+    "id": 2,
+    "name": "Standard Room",
+    "price": 80,
+    "description": "Cozy standard room with queen bed and modern amenities.",
+    "images": [
+      "images/standard1.jpg",
+      "images/standard2.jpg"
+    ],
+    "reviews": []
+  },
+  {
+    "id": 3,
+    "name": "Family Suite",
+    "price": 200,
+    "description": "Large family suite with two bedrooms, a living area, and kitchenette.",
+    "images": [
+      "images/family1.jpg",
+      "images/family2.jpg",
+      "images/family3.jpg",
+      "images/family4.jpg"
+    ],
+    "reviews": []
+  }
+]
